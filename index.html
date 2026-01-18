@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Primary Meta Tags -->
+  <!-- TODO: Replace with your paper title and author names -->
+  <meta name="title" content="Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking - AUTHOR_NAMES">
+  <!-- TODO: Write a compelling 150-160 character description of your research -->
+  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Add 5-10 relevant keywords for your research area -->
+  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
+  <!-- TODO: List all authors -->
+  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <!-- TODO: Replace with your institution or lab name -->
+  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
+  <!-- TODO: Same as paper title above -->
+  <meta property="og:title" content="Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking">
+  <!-- TODO: Same as description above -->
+  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Replace with your actual website URL -->
+  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
+  <!-- TODO: Create a 1200x630px preview image and update path -->
+  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking - Research Preview">
+  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
+  <meta property="article:author" content="FIRST_AUTHOR_NAME">
+  <meta property="article:section" content="Research">
+  <meta property="article:tag" content="KEYWORD1">
+  <meta property="article:tag" content="KEYWORD2">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- TODO: Replace with your lab/institution Twitter handle -->
+  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
+  <!-- TODO: Replace with first author's Twitter handle -->
+  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
+  <!-- TODO: Same as paper title above -->
+  <meta name="twitter:title" content="Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking">
+  <!-- TODO: Same as description above -->
+  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Same as social preview image above -->
+  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta name="twitter:image:alt" content="Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking - Research Preview">
+
+  <!-- Academic/Research Specific -->
+  <meta name="citation_title" content="Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking">
+  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
+  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="CONFERENCE_NAME">
+  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
+  
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://documentcloud.adobe.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+
+  <!-- TODO: Replace with your paper title and authors -->
+  <title>Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking</title>
+  
+  <!-- Favicon and App Icons -->
+  <!-- <link rel="icon" type="image/x-icon" href="static/images/favicon.ico"> -->
+  <!-- <link rel="apple-touch-icon" href="static/images/favicon.ico"> -->
+  
+  <!-- Critical CSS - Load synchronously -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+  
+  <!-- Fonts - Optimized loading -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- MathJax for LaTeX rendering -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true,
+        processEnvironments: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  
+  <!-- Defer non-critical JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+  
+  <!-- Structured Data for Academic Papers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Learning Event Perturbation Field for Continuous Event Stream-Based Object Tracking",
+    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "FIRST_AUTHOR_NAME",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "INSTITUTION_NAME"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "SECOND_AUTHOR_NAME",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "INSTITUTION_NAME"
+        }
+      }
+    ],
+    "datePublished": "2024-01-01",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CONFERENCE_OR_JOURNAL_NAME"
+    },
+    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
+    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
+    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
+    "abstract": "FULL_ABSTRACT_TEXT_HERE",
+    "citation": "BIBTEX_CITATION_HERE",
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "mainEntity": {
+      "@type": "WebPage",
+      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
+    },
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "RESEARCH_AREA_1"
+      },
+      {
+        "@type": "Thing", 
+        "name": "RESEARCH_AREA_2"
+      }
+    ]
+  }
+  </script>
+  
+  <!-- Website/Organization Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "INSTITUTION_OR_LAB_NAME",
+    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
+    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
+    "sameAs": [
+      "https://twitter.com/YOUR_TWITTER_HANDLE",
+      "https://github.com/YOUR_GITHUB_USERNAME"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- More Works Dropdown - Commented out -->
+  <!--
+  <div class="more-works-container">
+    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
+      <i class="fas fa-flask"></i>
+      More Works
+      <i class="fas fa-chevron-down dropdown-arrow"></i>
+    </button>
+    <div class="more-works-dropdown" id="moreWorksDropdown">
+      <div class="dropdown-header">
+        <h4>More Works from Our Lab</h4>
+        <button class="close-btn" onclick="toggleMoreWorks()">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="works-list">
+        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
+          <div class="work-info">
+            <h5>Paper Title 1</h5>
+            <p>Brief description of the work and its main contribution.</p>
+            <span class="work-venue">Conference/Journal 2024</span>
+          </div>
+          <i class="fas fa-external-link-alt"></i>
+        </a>
+        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
+          <div class="work-info">
+            <h5>Paper Title 2</h5>
+            <p>Brief description of the work and its main contribution.</p>
+            <span class="work-venue">Conference/Journal 2023</span>
+          </div>
+          <i class="fas fa-external-link-alt"></i>
+        </a>
+        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
+          <div class="work-info">
+            <h5>Paper Title 3</h5>
+            <p>Brief description of the work and its main contribution.</p>
+            <span class="work-venue">Conference/Journal 2023</span>
+          </div>
+          <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  -->
+
+  <main id="main-content">
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <!-- TODO: Replace with your paper title -->
+            <h1 class="title is-1 publication-title">Learning Event Perturbation Field for Continuous Event Stream-Based<br>Object Tracking</h1>
+            <div class="is-size-5 publication-authors">
+              <!-- TODO: Replace with your paper authors and their personal links -->
+              <!-- <span class="author-block">
+                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
+                <span class="author-block">
+                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
+                  <span class="author-block">
+                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
+                  </span>
+                  </div> -->
+
+                  <!-- <div class="is-size-5 publication-authors"> -->
+                    <!-- TODO: Replace with your institution and conference/journal info -->
+                    <!-- <span class="author-block">Institution Name<br>Conference name and year</span> -->
+                    <!-- TODO: Remove this line if no equal contribution -->
+                    <!-- <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span> -->
+                  <!-- </div> -->
+
+                  <div class="column has-text-centered">
+                    <div class="publication-links">
+                         <!-- TODO: Update with your arXiv paper ID -->
+                      <span class="link-block">
+                        <!-- <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank" -->
+                        <a href="javascript:void(0)" 
+                        class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                          <i class="fas fa-file-pdf"></i>
+                        </span>
+                        <span>Paper</span>
+                      </a>
+                    </span>
+
+                    <!-- TODO: Add your supplementary material PDF or remove this section -->
+                    <!-- <span class="link-block">
+                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-file-pdf"></i>
+                      </span>
+                      <span>Supplementary</span>
+                    </a>
+                  </span> -->
+
+                  <!-- TODO: Replace with your GitHub repository URL -->
+                  <span class="link-block">
+                    <!-- <a href="https://github.com/YOUR REPO HERE" target="_blank" -->
+                    <a href="javascript:void(0)" 
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code (Coming Soon)</span>
+                  </a>
+                </span>
+
+                <!-- TODO: Update with your arXiv paper ID -->
+                <span class="link-block">
+                  <!-- <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank" -->
+                  <a href="javascript:void(0)" 
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Teaser video-->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <!-- TODO: Replace with your teaser video -->
+      <!-- <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata"> -->
+        <!-- TODO: Add your video file path here -->
+        <!-- <source src="static/videos/banner_video.mp4" type="video/mp4"> -->
+      <!-- </video> -->
+      <!-- TODO: Replace with your video description -->
+      <!-- <h2 class="subtitle has-text-centered">
+        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
+      </h2> -->
+      <div class="content has-text-justified">
+        <div style="text-align: center; margin: 2rem 0;">
+          <img src="static/images/epf.png" alt="Image description" style="max-width: 100%; height: auto" loading="lazy">
+        </div>
+        <p>
+          In this work, we propose the <i>Event Perturbation Field (EPF)</i> to capture the temporal dynamics underlying events via an attention mechanism.
+          It is a core element for building a tracker based solely on asynchronous events. 
+          EPF is specifically designed for processing asynchronous events and facilitates the seamless conversion from asynchronous to structured data representation.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End teaser video -->
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Event-based cameras offer promising potential for object tracking due to their high temporal resolution and low latency.
+            However, the sparse and asynchronous nature of event data presents unique challenges for event-only-based object tracking. 
+            Most existing approaches rely on handcrafted event encoding to construct structured representations, but these predefined formats are not optimized for downstream object tracking, inadvertently degrading tracking performance.
+            Moreover, these methods lack a systematic formulation of the tracking problem in the context of event streams. 
+            In this work, we refine the definition of event-based tracking and provide a more accurate description of tracking objectives within event data. 
+            To better exploit the patterns underlying raw events, we propose a novel Event Perturbation Field (EPF), a learnable and stackable representation that enables the optimal event features to be learned end-to-end. 
+            From the perspective of event fields, EPF can be interpreted as a learnable event vector field. 
+            To demonstrate the effectiveness of EPF for event-based tracking, we develop a transformer-based tracking framework that establishes seamless information flow between raw events and target states in an end-to-end manner. 
+            Comprehensive experiments validate the advantages of EPF, and our tracker achieves state-of-the-art performance on multiple challenging event-based benchmarks.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+<!-- Paper info -->
+<section class="section hero">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Temporal Disambiguation in<br>Continuous Stream Tracking</h2>
+        <div class="content has-text-justified">
+          <p>
+            We focuses exclusively on continuous event stream-based object tracking, leveraging the complete stream $E_{f\rightarrow f+1}$ spanning the full inter-frame interval to preserve richer spatiotemporal cues.
+            The continuous accumulation of events introduces spatial blur, necessitating explicit temporal focus of the target state.
+            Therefore, we define two modes, <i>backward-focus (BF)</i> and <i>forward-focus (FF)</i>.
+            These modes explicitly target the initial state $\mathbf{s}_f$ and terminal state $\mathbf{s}_{f+1}$, respectively, thereby defining unambiguous tracking objectives over continuous event streams.
+          </p>
+          <div style="text-align: center; margin: 2rem 0;">
+            <img src="static/images/comp_bp_fp.png" alt="Image description" style="max-width: 70%; height: auto" loading="lazy">
+            <h2 class="subtitle has-text-centered" style="font-size: 1rem !important; color: var(--text-secondary); margin-top: 1rem; font-weight: 500;">
+              Exposure-bound snapshots neglect temporal information, while continuous streams preserve richer spatiotemporal cues but require explicit temporal focus disambiguation via backward- and forward-focus modes.
+            </h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper info -->
+
+<!-- Video visualization -->
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Visualization of EPFT Tracking</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <div class="content has-text-justified">
+            <p>
+              Given the powerful relational modeling capabilities of transformers, we adopt an encoder-decoder architecture, combining it with EPF to establish a seamless association between raw events and the target state.
+              Figure illustrates the overall architecture of the proposed EPF Transformer (EPFT) tracker for event-only object tracking.
+            </p>
+          </div>
+          <div style="text-align: center; margin: 2rem 0;">
+            <img src="static/images/epft_overview_tbg.png" alt="Image description" style="max-width: 70%; height: auto" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <div id="results-carousel" class="carousel results-carousel">
+        <div class="item item-video1">
+          <video poster="" id="video1" muted loop height="100%" preload="metadata">
+            <source src="static/videos/FE108_cow_mul222.mp4" type="video/mp4">
+          </video>
+          <h2 class="subtitle has-text-centered">
+            FE108 - <i>cow_mul222</i>
+          </h2>
+        </div>
+
+        <div class="item item-video2">
+          <video poster="" id="video2" muted loop height="100%" preload="metadata">
+            <source src="static/videos/FE108_dove_motion.mp4" type="video/mp4">
+          </video>
+          <h2 class="subtitle has-text-centered">
+            FE108 - <i>dove_motion</i>
+          </h2>
+        </div>
+
+        <div class="item item-video3">
+          <video poster="" id="video3" muted loop height="100%" preload="metadata">
+            <source src="static/videos/FE108_dove_mul222.mp4" type="video/mp4">
+          </video>
+          <h2 class="subtitle has-text-centered">
+            FE108 - <i>dove_mul222</i>
+          </h2>
+        </div>
+
+        <div class="item item-video4">
+          <video poster="" id="video4" muted loop height="100%" preload="metadata">
+            <source src="static/videos/VisEvent_video_0070.mp4" type="video/mp4">
+          </video>
+          <h2 class="subtitle has-text-centered">
+            VisEvent - <i>video_0070</i>
+          </h2>
+        </div>
+
+        <div class="item item-video5">
+          <video poster="" id="video5" muted loop height="100%" preload="metadata">
+            <source src="static/videos/VisEvent_00453_UAV_outdoor6.mp4" type="video/mp4">
+          </video>
+          <h2 class="subtitle has-text-centered">
+            VisEvent - <i>00453_UAV_outdoor6</i>
+          </h2>
+        </div>
+
+        <div class="item item-video6">
+          <video poster="" id="video6" muted loop height="100%" preload="metadata">
+            <source src="static/videos/VisEvent_00511_person_outdoor6.mp4" type="video/mp4">
+          </video>
+          <h2 class="subtitle has-text-centered">
+            VisEvent - <i>00511_person_outdoor6</i>
+          </h2>
+        </div>
+
+        <div class="item item-video7">
+          <video poster="" id="video7" muted loop height="100%" preload="metadata">
+            <source src="static/videos/COESOT_dvSave-2021_12_21_10_52_32.mp4" type="video/mp4">
+          </video>
+          <h2 class="subtitle has-text-centered">
+            COESOT - <i>dvSave-10_52_32</i>
+          </h2>
+        </div>
+
+        <div class="item item-video8">
+          <video poster="" id="video8" muted loop height="100%" preload="metadata">
+            <source src="static/videos/COESOT_dvSave-2022_08_18_16_56_23.mp4" type="video/mp4">
+          </video>
+          <h2 class="subtitle has-text-centered">
+            COESOT - <i>dvSave-16_56_23</i>
+          </h2>
+        </div>
+
+        <div class="item item-video9">
+          <video poster="" id="video9" muted loop height="100%" preload="metadata">
+            <source src="static/videos/COESOT_dvSave-2022_08_21_13_21_14.mp4" type="video/mp4">
+          </video>
+          <h2 class="subtitle has-text-centered">
+            COESOT - <i>dvSave-13_21_14</i>
+          </h2>
+        </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End video visualization -->
+
+<!-- Image carousel -->
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Channel-Wise Visualization of EPF</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <div class="content has-text-justified">
+            <p>
+              To better understand whether the proposed tracker can distinguish event features under different tracking modes, we visualize selected channels of the EPF tensor in EPFT under the $5\Delta T$ setting.
+              As shown in the figure, EPF encodes a rich set of features across different channels. 
+              Notably, $C_7$ and $C_8$ clearly demonstrate how EPF adapts its focus under FF and BF tracking modes, which can be attributed to the learnable nature that allows it to discover task-optimal features end-to-end.
+              Furthermore, this alignment is already evident in the earlier stages of the network, indicating that EPF can encode task-specific features effectively.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container">
+      <div id="image-results-carousel" class="carousel results-carousel">
+
+        <div class="item">
+          <img src="static/images/FE108_box_hdr_1840_1845_epf.png" alt="First research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            FE108 - <i>box_hdr</i>
+          </h2>
+        </div>
+        <div class="item">
+          <img src="static/images/FE108_box_low_200_205_epf.png" alt="Second research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            FE108 - <i>box_low</i>
+          </h2>
+        </div>
+        <div class="item">
+          <img src="static/images/FE108_cow_mul222_1825_1830_epf.png" alt="Third research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            FE108 - <i>cow_mul222</i>
+          </h2>
+        </div>
+        <div class="item">
+          <img src="static/images/FE108_dove_motion_1615_1620_epf.png" alt="Fourth research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            FE108 - <i>dove_motion</i>
+          </h2>
+        </div>
+
+        <div class="item">
+          <img src="static/images/VisEvent_00413_UAV_outdoor6_30_35_epf.png" alt="First research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            VisEvent - <i>00413_UAV_outdoor6</i>
+          </h2>
+        </div>
+        <div class="item">
+          <img src="static/images/VisEvent_00506_person_outdoor6_55_60_epf.png" alt="Second research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            VisEvent - <i>00506_person_outdoor6</i>
+          </h2>
+        </div>
+        <div class="item">
+          <img src="static/images/VisEvent_00511_person_outdoor6_20_25_epf.png" alt="Third research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            VisEvent - <i>00511_person_outdoor6</i>
+          </h2>
+        </div>
+
+        <div class="item">
+          <img src="static/images/COESOT_dvSave-2022_01_26_20_05_37_215_220_epf.png" alt="First research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            COESOT - <i>dvSave-20_05_37</i>
+          </h2>
+        </div>
+        <div class="item">
+          <img src="static/images/COESOT_dvSave-2022_02_07_22_27_06_85_90_epf.png" alt="Second research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            COESOT - <i>dvSave-22_27_06</i>
+          </h2>
+        </div>
+        <div class="item">
+          <img src="static/images/COESOT_dvSave-2022_08_21_10_27_48_200_205_epf.png" alt="Third research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            COESOT - <i>dvSave-10_27_48</i>
+          </h2>
+        </div>
+        <div class="item">
+          <img src="static/images/COESOT_dvSave-2022_09_15_23_59_03_135_140_epf.png" alt="Fourth research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            COESOT - <i>dvSave-23_59_03</i>
+          </h2>
+        </div>
+        <div class="item">
+          <img src="static/images/COESOT_dvSave-2022_09_17_23_18_30_215_220_epf.png" alt="Fourth research result visualization" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">
+            COESOT - <i>dvSave-23_18_30</i>
+          </h2>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End image carousel -->
+
+
+
+
+<!-- Youtube video -->
+<!-- <section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3 has-text-centered">Video Presentation</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          
+          <div class="publication-video">
+            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+<!-- End youtube video -->
+
+
+<!-- Video carousel -->
+<!-- <section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3 has-text-centered">Another Carousel</h2>
+      <div id="results-carousel" class="carousel results-carousel">
+        <div class="item item-video1">
+          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
+            <source src="static/videos/carousel1.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video2">
+          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
+            <source src="static/videos/carousel2.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video3">
+          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
+            <source src="static/videos/carousel3.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+<!-- End video carousel -->
+
+
+
+
+
+
+<!-- Paper poster -->
+<!-- <section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title">Poster</h2>
+
+      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
+          </iframe>
+        
+      </div>
+    </div>
+  </section> -->
+<!--End paper poster -->
+
+
+
+<!--BibTex citation -->
+  <!-- <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
+  title={Your Paper Title Here},
+  author={First Author and Second Author and Third Author},
+  journal={Conference/Journal Name},
+  year={2024},
+  url={https://your-domain.com/your-project-page}
+}</code></pre>
+    </div>
+</section> -->
+<!--End BibTex citation -->
+
+
+ <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>
