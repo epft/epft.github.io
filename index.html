@@ -350,7 +350,7 @@
         <p>
           In this work, we propose the <i>Event Perturbation Field (EPF)</i> to capture the temporal dynamics underlying events via an attention mechanism.
           It is a core element for building a tracker based solely on asynchronous events. 
-          EPF is specifically designed for processing asynchronous events and facilitates the seamless conversion from asynchronous to structured data representation.
+          EPF is a learnable and stackable event representation that unifies feature extraction from raw asynchronous events with a structured representation.
         </p>
       </div>
     </div>
@@ -367,13 +367,12 @@
         <div class="content has-text-justified">
           <p>
             Event-based cameras offer promising potential for object tracking due to their high temporal resolution and low latency.
-            However, the sparse and asynchronous nature of event data presents unique challenges for event-only-based object tracking. 
-            Most existing approaches rely on handcrafted event encoding to construct structured representations, but these predefined formats are not optimized for downstream object tracking, inadvertently degrading tracking performance.
-            Moreover, these methods lack a systematic formulation of the tracking problem in the context of event streams. 
-            In this work, we refine the definition of event-based tracking and provide a more accurate description of tracking objectives within event data. 
-            To better exploit the patterns underlying raw events, we propose a novel Event Perturbation Field (EPF), a learnable and stackable representation that enables the optimal event features to be learned end-to-end. 
-            From the perspective of event fields, EPF can be interpreted as a learnable event vector field. 
-            To demonstrate the effectiveness of EPF for event-based tracking, we develop a transformer-based tracking framework that establishes seamless information flow between raw events and target states in an end-to-end manner. 
+            However, the sparse and asynchronous nature of event streams makes it nontrivial to construct effective representations for event-only tracking.
+            Existing methods predominantly rely on handcrafted event encodings, which are agnostic to downstream tracking objectives and often fail to fully exploit the temporal structure of events.
+            In this work, we show that variations in tracking objectives fundamentally affect how event information should be represented, motivating the need for a task-adaptive event representation.
+            We propose a novel Event Perturbation Field (EPF), a learnable and stackable event representation that enables end-to-end optimization of event features for object tracking.
+            EPF models raw events as a learnable event vector field, capturing temporal perturbations in a flexible and objective-aware manner.
+            To demonstrate the effectiveness of EPF for continuous event stream-based object tracking, we develop a transformer-based tracking framework that directly bridges raw event streams and target state prediction.
             Comprehensive experiments validate the advantages of EPF, and our tracker achieves state-of-the-art performance on multiple challenging event-based benchmarks.
           </p>
         </div>
@@ -531,7 +530,7 @@
         <div class="column is-four-fifths">
           <div class="content has-text-justified">
             <p>
-              To better understand whether the proposed tracker can distinguish event features under different tracking modes, we visualize selected channels of the EPF tensor in EPFT under the $5\Delta T$ setting.
+              To better examine whether the proposed tracker learns discriminative event representations under different tracking modes, we visualize different channels of the EPF tensor in EPFT under the $5\Delta T$ setting.
               As shown in the figure, EPF encodes a rich set of features across different channels. 
               Notably, $C_7$ and $C_8$ clearly demonstrate how EPF adapts its focus under FF and BF tracking modes, which can be attributed to the learnable nature that allows it to discover task-optimal features end-to-end.
               Furthermore, this alignment is already evident in the earlier stages of the network, indicating that EPF can encode task-specific features effectively.
